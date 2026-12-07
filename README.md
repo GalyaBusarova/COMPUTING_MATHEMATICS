@@ -1,17 +1,5 @@
 # Вычислительная математика · МФТИ
 
-## Запуск
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate  # macOS 
-pip install -r requirements.txt
-python -m differentiation.experiment --show
-python -m linear_systems.experiment --show
-python -m nonlinear.experiment --show
-python -m unittest discover -s tests -v
-```
-
 | Работа | Исходники | Результаты |
 |---|---|---|
 | 1. Дифференцирование | [differentiation](differentiation) | [5 графиков и CSV](differentiation/results) |
