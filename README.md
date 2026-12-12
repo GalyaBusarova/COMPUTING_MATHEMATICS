@@ -5,6 +5,7 @@
 | 1. Дифференцирование | [differentiation](differentiation) | [5 графиков и CSV](differentiation/results) |
 | 2. СЛАУ | [linear_systems](linear_systems) | [график и таблицы](linear_systems/results) |
 | 3. Нелинейные задачи | [nonlinear](nonlinear) | [8 графиков и таблицы](nonlinear/results) |
+| 4. Приближение функций | [approximation](approximation) | [Графики и таблица](approximation/results) |
 
 ## 1. Численное дифференцирование
 
@@ -24,4 +25,8 @@
 
 ![Сходимость для IV.12.6](nonlinear/results/12_6_g_convergence.png)
 
+## 4. Приближение функций
 
+[Условие, алгоритмы и выводы](approximation/README.md). VI.9.29 — экстраполяция населения США на 2010 год. Полином Ньютона, естественный кубический сплайн с собственной прогонкой и МНК с QR-разложением.
+
+![Прогноз населения](approximation/results/comparison.svg)
