@@ -5,13 +5,36 @@
 Построить решение, исследовать сходимость по сетке и влияние усреднения теплопроводности.
 [Исходное условие](task/25.png).
 
-**Требования:** Python 3.8+, NumPy ≥ 1.24, Matplotlib ≥ 3.6.
+**Требования:** Python 3.8+, NumPy 1.24–2.3, Matplotlib ≥ 3.6.
 
 **Запуск из корня репозитория:**
 
 ```bash
-python3 -m pip install -r group_lab_2/requirements.txt
-python3 group_lab_2/nonlinear_heat.py
+python3 -m pip install "numpy>=1.24,<2.4" "matplotlib>=3.6"
+python3 "ГРУППОВАЯ ЛАБА 2/nonlinear_heat.py"
 ```
 
-Графики и данные сохраняются в `group_lab_2/results/`.
+Графики и данные сохраняются в `results/`.
+
+## Результаты
+
+### 1. Температура и сравнение с точным решением
+
+![Температура и профили](results/temperature.png)
+
+### 2. Сходимость на сгущающейся сетке
+
+![Сходимость](results/convergence.png)
+
+[Таблица погрешностей](results/convergence.csv).
+
+### 3. Взаимодействие двух очагов
+
+![Два очага](results/hotspots.png)
+
+### 4. Влияние расстояния и асимметрии
+
+![Сравнение очагов](results/hotspots_comparison.png)
+
+[Таблица экспериментов](results/hotspots_summary.csv) · [Истории максимумов](results/hotspots_histories.csv).
+
