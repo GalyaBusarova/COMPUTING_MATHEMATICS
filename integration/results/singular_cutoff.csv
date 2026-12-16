@@ -1,0 +1,2 @@
+delta,value,refined_value,step_difference,tail_bound,absolute_error
+1e-10,1.5707763233927219,1.570776326776893,3.3841711655213658e-09,2e-05,2.000001800350759e-05
